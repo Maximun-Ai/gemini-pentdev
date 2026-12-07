@@ -190,3 +190,8 @@ Consulta el archivo `LICENSE` de este repositorio para los detalles completos de
 ## 🏴 Etiquetas
 
 `#red-team` `#offensive-security` `#pentesting` `#web-security` `#api-security` `#appsec` `#purple-team` `#gemini-cli` `#lab-only`
+
+
+## Palabras clave para búsqueda
+
+Red Team autorizado, pentesting web, seguridad de APIs, OWASP, PTES, análisis de lógica de negocio, simulación controlada y reporte de vulnerabilidades.
